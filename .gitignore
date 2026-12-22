@@ -1,0 +1,9 @@
+config/db.php
+.env
+public/uploads/*
+!public/uploads/.gitkeep
+.vscode/
+Thumbs.db
+desktop.ini
+*.log
+*.tmp

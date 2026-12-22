@@ -6,7 +6,7 @@
                 <meta charset="UTF-8">
                 <meta name="viewport" content="width=device-width, initial-scale=1.0">
                 <title>MusicHub GE — ქართული მუსიკალური სივრცე</title>
-                <link rel="stylesheet" href="main.css">
+                <link rel="stylesheet" href="assets/css/main.css">
            </head>
 <body>
       <header class="navbar">
@@ -42,13 +42,3 @@
 
 
     </section>
-    
-  </main>
-
-  <footer>
-
-    <p>© 2026 MusicHub GE. შექმნილია მუსიკოსებისთვის.</p>
-    
-  </footer>
-</body>
-</html>
